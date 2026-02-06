@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #fcfcfa;
+  color: #1f4d4f;
+}
+
+/* Headings */
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 2.7rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+/* Paragraphs */
+
+p {
+  color: #2e5d5f;
+  line-height: 1.75;
+}
+
+/* Buttons */
+
+button {
+  letter-spacing: 0.12em;
+  font-weight: 600;
+}
+
+/* Theme utilities */
+
+.bg-secondary {
+  background: #f4f1ec;
+}
+
+.bg-accent {
+  background: #c47a5a;
+}
+
+.text-primary {
+  color: #1f4d4f;
+}
+
+.border-primary {
+  border-color: #1f4d4f;
+}

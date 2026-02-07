@@ -8,7 +8,6 @@ body {
   color: #1f4d4f;
 }
 
-/* Headings */
 
 h1 {
   font-size: 3.5rem;
@@ -26,21 +25,20 @@ h3 {
   font-weight: 500;
 }
 
-/* Paragraphs */
+
 
 p {
   color: #2e5d5f;
   line-height: 1.75;
 }
 
-/* Buttons */
+
 
 button {
   letter-spacing: 0.12em;
   font-weight: 600;
 }
 
-/* Theme utilities */
 
 .bg-secondary {
   background: #f4f1ec;

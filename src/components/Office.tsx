@@ -20,7 +20,7 @@ export default function Office() {
       </p>
 
       <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12">
-        {/* Office Image 1 */}
+        
         <div className="border border-primary p-4">
           <div className="relative h-[300px]">
             <Image
@@ -37,7 +37,7 @@ export default function Office() {
           </p>
         </div>
 
-        {/* Office Image 2 */}
+        
         <div className="border border-primary p-4">
           <div className="relative h-[300px]">
             <Image
